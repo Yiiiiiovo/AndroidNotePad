@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">便签</string>
+    <string name="live_folder_name">笔记</string>
+
+    <string name="title_edit_title">笔记标题</string>
+    <string name="title_create">新建笔记</string>
+    <string name="title_edit">编辑：%1$s</string>
+    <string name="title_notes_list">我的笔记</string>
+
+    <string name="menu_add">新建笔记</string>
+    <string name="menu_save">保存</string>
+    <string name="menu_delete">删除</string>
+    <string name="menu_open">打开</string>
+    <string name="menu_revert">撤销修改</string>
+    <string name="menu_copy">复制</string>
+    <string name="menu_paste">粘贴</string>
+    <string name="menu_search">搜索</string>
+    <string name="menu_category">分类筛选</string>
+    <string name="menu_theme">主题颜色</string>
+    <string name="menu_export">导出笔记</string>
+    <string name="menu_backup">备份到本地</string>
+    <string name="menu_restore">从备份恢复</string>
+
+    <string name="search_hint">搜索标题或内容</string>
+    <string name="empty_notes">暂无笔记，点击右上角新建</string>
+    <string name="untitled">无标题</string>
+    <string name="no_notes">没有可导出的笔记</string>
+    <string name="export_success">导出成功</string>
+    <string name="export_failed">导出失败</string>
+    <string name="backup_success">备份成功，文件位于：%1$s</string>
+    <string name="backup_failed">备份失败</string>
+    <string name="restore_confirm">恢复备份会覆盖当前所有笔记，是否继续？</string>
+    <string name="restore_success">恢复成功，共恢复 %1$d 条笔记</string>
+    <string name="restore_failed">恢复失败，请先创建备份</string>
+    <string name="category_label">分类：</string>
+
+    <string name="button_ok">确定</string>
+    <string name="button_cancel">取消</string>
+    <string name="text_title">标题：</string>
+
+    <string name="resolve_edit">编辑笔记</string>
+    <string name="resolve_title">编辑标题</string>
+
+    <string name="error_title">错误</string>
+    <string name="error_message">加载笔记失败</string>
+    <string name="nothing_to_save">没有需要保存的内容</string>
+
+    <string-array name="categories">
+        <item>工作</item>
+        <item>学习</item>
+        <item>生活</item>
+        <item>其他</item>
+    </string-array>
+
+    <string-array name="categories_filter">
+        <item>全部</item>
+        <item>工作</item>
+        <item>学习</item>
+        <item>生活</item>
+        <item>其他</item>
+    </string-array>
+
+    <string-array name="theme_names">
+        <item>蓝色主题</item>
+        <item>绿色主题</item>
+        <item>紫色主题</item>
+    </string-array>
+</resources>

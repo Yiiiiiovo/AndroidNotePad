@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light">
+        <item name="android:colorPrimary">@color/primary</item>
+        <item name="android:colorPrimaryDark">@color/primary_dark</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/window_bg</item>
+    </style>
+
+    <style name="AppTheme.Green">
+        <item name="android:colorPrimary">@color/primary_green</item>
+        <item name="android:colorPrimaryDark">@color/primary_dark_green</item>
+        <item name="android:colorAccent">@color/accent_green</item>
+    </style>
+
+    <style name="AppTheme.Purple">
+        <item name="android:colorPrimary">@color/primary_purple</item>
+        <item name="android:colorPrimaryDark">@color/primary_dark_purple</item>
+        <item name="android:colorAccent">@color/accent_purple</item>
+    </style>
+</resources>
